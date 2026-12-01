@@ -1,0 +1,41 @@
+Running query_flows.sbatch on r7625ing-gpu02.scope.unina.it at Wed Jul 15 16:10:41 CEST 2026
+Starting query flows processing...
+
+
+[FASE 1]: recupera le labels per tutti i database .db in /mapping_flow_packet/
+Retrieved labels for /mapping_flow_packet/friday/friday_index.db:
+['BENIGN', 'Botnet', 'Botnet - Attempted', 'DDoS', 'Portscan']
+Retrieved labels for /mapping_flow_packet/monday/monday_index.db:
+['BENIGN']
+Retrieved labels for /mapping_flow_packet/thursday/thursday_index.db:
+['BENIGN', 'Infiltration', 'Infiltration - Attempted', 'Infiltration - Portscan', 'Web Attack - Brute Force', 'Web Attack - Brute Force - Attempted', 'Web Attack - SQL Injection', 'Web Attack - SQL Injection - Attempted', 'Web Attack - XSS', 'Web Attack - XSS - Attempted']
+Retrieved labels for /mapping_flow_packet/tuesday/tuesday_index.db:
+['BENIGN', 'FTP-Patator', 'FTP-Patator - Attempted', 'SSH-Patator', 'SSH-Patator - Attempted']
+Retrieved labels for /mapping_flow_packet/wednesday/wednesday_index.db:
+['BENIGN', 'DoS GoldenEye', 'DoS GoldenEye - Attempted', 'DoS Hulk', 'DoS Hulk - Attempted', 'DoS Slowhttptest', 'DoS Slowhttptest - Attempted', 'DoS Slowloris', 'DoS Slowloris - Attempted', 'Heartbleed']
+
+
+[FASE 2]: recupera i flow_id per una label specifica nel primo database .db
+Retrieved 736 flow IDs for label 'Botnet' in database '/mapping_flow_packet/friday/friday_index.db'.
+
+
+[FASE 3]: recupera i pacchetti per il primo flow_id della lista
+Retrieved 9 packets for flow ID '062557_Botnet_cic2017'.
+First packet details for flow ID '062557_Botnet_cic2017':
+Timestamp: 1499434776.267908
+Data length: 66 bytes
+PCAP file: /data/pcap/Friday-WorkingHours.pcap
+Offset: 5368307550
+Ambiguous: 0
+Source IP: 192.168.10.5, Destination IP: 205.174.165.73, Protocol: 6, Source Port: 53709, Destination Port: 8080, TCP Flags: 2
+Source IP: 205.174.165.73, Destination IP: 192.168.10.5, Protocol: 6, Source Port: 8080, Destination Port: 53709, TCP Flags: 18
+Source IP: 192.168.10.5, Destination IP: 205.174.165.73, Protocol: 6, Source Port: 53709, Destination Port: 8080, TCP Flags: 16
+Source IP: 192.168.10.5, Destination IP: 205.174.165.73, Protocol: 6, Source Port: 53709, Destination Port: 8080, TCP Flags: 24
+Source IP: 205.174.165.73, Destination IP: 192.168.10.5, Protocol: 6, Source Port: 8080, Destination Port: 53709, TCP Flags: 16
+Source IP: 205.174.165.73, Destination IP: 192.168.10.5, Protocol: 6, Source Port: 8080, Destination Port: 53709, TCP Flags: 24
+Source IP: 192.168.10.5, Destination IP: 205.174.165.73, Protocol: 6, Source Port: 53709, Destination Port: 8080, TCP Flags: 17
+Source IP: 205.174.165.73, Destination IP: 192.168.10.5, Protocol: 6, Source Port: 8080, Destination Port: 53709, TCP Flags: 17
+Source IP: 192.168.10.5, Destination IP: 205.174.165.73, Protocol: 6, Source Port: 53709, Destination Port: 8080, TCP Flags: 16
+
+
+End of query flows processing.
